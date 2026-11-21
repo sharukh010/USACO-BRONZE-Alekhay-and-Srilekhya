@@ -16,11 +16,16 @@ current_sequence = final_sequence.copy()
 
 undo_shuffle_sequence = [0 for i in range(n)]
 
+# finding undo shuffle sequence
+# Time complexity: O(N) 
 for i in range(n): 
     undo_shuffle_sequence[shuffle_sequence[i]-1] = i +1 
 
-for shuffle in range(3): 
-    for index in range(n): 
+# pefroming shuffles 
+# time complexity: O(3N)
+for shuffle in range(3):
+    for index in range(n):
+        # reversing shuffling  
         current_sequence[undo_shuffle_sequence[index]-1] = prev_sequence[index]
 
     prev_sequence = current_sequence.copy()
