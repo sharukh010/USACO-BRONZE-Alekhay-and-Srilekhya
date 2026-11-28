@@ -57,5 +57,11 @@ fill_data(aseg_s,aseg_e,aseg_sl,actual_distance,actual_speed_limit,n)
 # getting ranges of covered segments 
 fill_data(cseg_s,cseg_e,cseg_sl,covered_distance,covered_speed_limit,m)
 
-print(aseg_s,aseg_e,aseg_sl)
-print(cseg_s,cseg_e,cseg_sl)
+max_speed_exceeded = 0 
+for distance in range(1,101): 
+    sl = get_speed_limit(distance)
+    cs = get_speed_limit(distance,False) # covered speed limit 
+    max_speed_exceeded = max(max_speed_exceeded,cs-sl)
+
+with open(output_file,"w") as file: 
+    print(max_speed_exceeded,file=file)
