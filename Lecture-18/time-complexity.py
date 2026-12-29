@@ -1,5 +1,6 @@
 # This program execution is independent on the input size 
 # Time complexity: O(1) -> constant 
+# Space complexity: O(1) -> constant 
 # number = int(input("Enter a number: "))
 # total = (number * (number + 1 ))/2 
 # print(f"Total: {total}")
@@ -15,6 +16,7 @@ ex:
 """
 
 # Time complexity: O(N)
+# Space complexity: O(1)
 # n = int(input("Enter the value of n: ")) # O(1)
 # total = 0 # O(1)
 # for i in range(1,n+1): # O(N)
@@ -23,6 +25,7 @@ ex:
 
 
 # Time complexity: O(N^2)
+# Space complexity: O(N^2)
 # nums = [[1,2,3],[4,5,6],[7,8,9]]
 # # rows = 3 
 # # cols = 3 

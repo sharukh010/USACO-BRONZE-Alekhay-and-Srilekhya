@@ -1,0 +1,113 @@
+1) What is the time complexity of the following program? 
+
+code: 
+def calculate(n):
+    for i in range(n):
+        print(i)
+
+calculate(10) 
+
+options: 
+A) O(1)
+B) O(n) -> correct 
+C) O(n^2)
+D) O(log n)
+
+2) What is the time complexity of the following program? 
+
+code: 
+def calculate(n):
+    while n > 1:
+        print(n)
+        n = n // 2
+
+calculate(100)
+options: 
+A) O(1)
+B) O(n) 
+C) O(n^2)
+D) O(log n) <- correct 
+
+explanation: 
+n = 10,5,2,1
+counter = 1,2,3
+
+n = 100,50,25,12,6,3,2,1
+counter = 1,2,3,4,5,6,7
+
+3) What is the time complexity of the following program? 
+
+code: 
+def calculate(n):
+    for i in range(n):
+        for j in range(n):
+            print(i, j)
+
+calculate(5)
+
+options: 
+A) O(1)
+B) O(n) 
+C) O(n^2) -> correct 
+D) O(log n)
+
+4) What is the time complexity of the following program? 
+
+code: 
+def calculate(n):
+    for i in range(n):
+        j = 0
+
+        while j < n:
+            print(i, j)
+            j += 2
+
+calculate(10)
+
+options: 
+A) O(n)
+B) O(n logn) 
+C) O(n^2) - correct 
+D) O(log n)
+
+explanation:
+n = 10 
+j = 0  
+while j<n: O(N/2)
+    print(i,j)
+    j += 2 
+
+j = 0 , 2 , 4, 8 
+
+n = 100 
+j = 0 , 2, 4, 8 , 10,12,
+
+O(N) * O(N/2) = O(N^2/2) -> O(N^2)
+
+5) What is the time complexity of the following program? 
+
+code: 
+def calculate(n):
+    for i in range(n): # O(N)
+        print(i)
+
+    for j in range(n * n): # O(N^2)
+        print(j)
+
+    k = n
+
+    while k > 1: # O(log n) 
+        print(k)
+        k = k // 2
+
+calculate(10)
+
+options: 
+A) O(n)
+B) O(n logn) 
+C) O(n^2) - correct
+D) O(log n)
+
+explanation: 
+O(N) + O(N^2) + O(log n) -> max time complexity 
+O(N^2)
